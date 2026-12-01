@@ -1,1 +1,1 @@
-{"checked_at_utc": "2026-12-01T14:28:17+00:00", "lightning": {"band": "CLEAR", "nearest_km": null}, "radar": {"nearest_km": null, "bucket": "none"}, "ec_alerts": []}
+{"checked_at_utc": "2026-12-01T14:59:05+00:00", "lightning": {"band": "CLEAR", "nearest_km": null}, "radar": {"nearest_km": 7.3, "bucket": "near"}, "ec_alerts": []}
